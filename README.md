@@ -1,4 +1,4 @@
-# Project 2: Data Classification Using AI 🍷🤖
+# Data Classification Using AI 🍷🤖
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-Latest-orange.svg)
