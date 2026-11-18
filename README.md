@@ -58,7 +58,7 @@ Execute the cells sequentially to see intermediate outputs, such as dataframes a
 
 ## 📈 Results & Evaluation Metrics
 The model's performance is evaluated on a 20% holdout test set. Typical outputs include:
-- **Accuracy Score:** High accuracy (> 95%) predicting the correct wine cultivar.
+- **Accuracy Score:** 100% on the 36-sample test set (verified by running `data_classification.py`). The Wine dataset is small and its classes are well separated, so this is a sanity check of the workflow rather than a hard benchmark.
 - **Confusion Matrix:** Provides a breakdown of true vs. predicted classifications to visualize any misclassifications.
 - **Classification Report:** Detailed metrics including **Precision**, **Recall**, and **F1-Score** for each of the 3 wine classes.
 
